@@ -1,0 +1,18 @@
+# Virtual environment
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Databases
+*.db
+
+# Pytest cache
+.pytest_cache/
+
+# Uploads (optional)
+uploads/
+
+# Environment variables
+.env
