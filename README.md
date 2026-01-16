@@ -60,6 +60,7 @@ This structure ensures normalized data storage and accurate progress tracking.
 ---
 
 # 📂 Project Structure
+```
 LEARNING HUB
 │
 ├── backend
@@ -117,9 +118,9 @@ LEARNING HUB
 │        ├── package.json
 │        ├── vite.config.js
 │── README.md
+```
 
 
----
 
 ## 📡 API Overview (Backend)
 
